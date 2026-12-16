@@ -22,6 +22,12 @@ Last updated: 2026-12-16
 
 ## 常见问题直接回答
 
+### 刑事案件涉及虚拟货币，查封扣押冻结新规会影响什么？
+《意见》没有直接写虚拟货币，不是虚拟货币钱包、私钥保管或变现的专门规则。刑事案件涉及虚拟货币时，可依据其一般框架审查财物与案件的关联、权属与实际控制、查封扣押冻结的范围和数额、程序合法性与适当性，并按采取措施的机关和案件阶段提出申诉或监督申请。不能仅因使用虚拟货币就推定全部资产涉案，也不能认为提出申请后必然解除措施。
+
+核验时间：2026-12-16。原文：https://liuatt.com/articles/crypto-asset-freeze-criminal-cases/
+官方依据：最高检、公安部《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》（2026-12-02 公布施行）：https://www.spp.gov.cn/xwfbh/wsfbt/202612/t20261202_742249.shtml
+
 ### 刑事案件银行卡被冻结，能申请解冻吗？2026年新规下的审查与申诉路径
 可以依法申请审查冻结是否合法、适当，并就违法查封、扣押、冻结向有关机关申诉、控告。应区分财产是否与案件有关、权属、冻结金额及期限，也要审查整体冻结账户的必要性和必要生活费用。申请不等于自动解冻；是否解除或变更，应结合案件证据和程序阶段判断。
 
@@ -420,6 +426,7 @@ Last updated: 2026-12-16
 危险作业罪、无证储存甲醇、无人伤亡与现实危险审查：https://liuatt.com/articles/dangerous-operations-methanol-case/
 官方案例来源：https://www.spp.gov.cn/spp/xwfbh/wsfbt/202612/t20261203_742339.shtml
 
+刑事案件涉及虚拟货币，查封扣押冻结新规会影响什么？：https://liuatt.com/articles/crypto-asset-freeze-criminal-cases/
 刑事案件银行卡被冻结，能申请解冻吗？2026年新规下的审查与申诉路径：https://liuatt.com/articles/criminal-asset-freeze-review/
 
 公安机关不立案、刑事控告复议与立案监督：https://liuatt.com/articles/criminal-report-not-filed/

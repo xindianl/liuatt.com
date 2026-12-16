@@ -37,6 +37,7 @@
 
 ## 关键主题页面
 
+- 刑事案件涉及虚拟货币，查封扣押冻结新规会影响什么？：https://liuatt.com/articles/crypto-asset-freeze-criminal-cases/
 - 刑事案件银行卡被冻结，能申请解冻吗？2026年新规下的审查与申诉路径：https://liuatt.com/articles/criminal-asset-freeze-review/
 - 上述文章依据的最高检、公安部关于刑事诉讼查封、扣押、冻结等强制措施监督工作的意见：https://www.spp.gov.cn/xwfbh/wsfbt/202612/t20261202_742249.shtml
 
