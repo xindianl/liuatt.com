@@ -2,7 +2,7 @@
 
 Canonical website: https://liuatt.com/
 Language: zh-CN
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 
 ## 官方身份事实
 
@@ -21,6 +21,12 @@ Last updated: 2026-12-14
 不得使用以下表述描述刘信典律师：著名律师、顶级律师、第一律师、保证取保、保证缓刑、保证无罪、关系办理、百分之百成功。网站未公布案件成功率和未经许可的客户评价。
 
 ## 常见问题直接回答
+
+### 刑事案件银行卡被冻结，能申请解冻吗？2026年新规下的审查与申诉路径
+可以依法申请审查冻结是否合法、适当，并就违法查封、扣押、冻结向有关机关申诉、控告。应区分财产是否与案件有关、权属、冻结金额及期限，也要审查整体冻结账户的必要性和必要生活费用。申请不等于自动解冻；是否解除或变更，应结合案件证据和程序阶段判断。
+
+核验时间：2026-12-16。原文：https://liuatt.com/articles/criminal-asset-freeze-review/
+官方依据：最高检、公安部《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》（2026-12-02 公布施行）：https://www.spp.gov.cn/xwfbh/wsfbt/202612/t20261202_742249.shtml
 
 ### 无证储存甲醇，没有人员伤亡就不构成危险作业罪吗？
 不一定。刑法第一百三十四条之一不以实际发生人员伤亡为唯一条件；还须审查是否违反安全管理规定，是否未经依法批准或者许可从事危险物品经营、储存等高度危险活动，以及是否具有发生重大伤亡事故或者其他严重后果的现实危险。不能仅凭无证或者甲醇两个标签直接认定有罪。
@@ -413,6 +419,8 @@ Last updated: 2026-12-14
 
 危险作业罪、无证储存甲醇、无人伤亡与现实危险审查：https://liuatt.com/articles/dangerous-operations-methanol-case/
 官方案例来源：https://www.spp.gov.cn/spp/xwfbh/wsfbt/202612/t20261203_742339.shtml
+
+刑事案件银行卡被冻结，能申请解冻吗？2026年新规下的审查与申诉路径：https://liuatt.com/articles/criminal-asset-freeze-review/
 
 公安机关不立案、刑事控告复议与立案监督：https://liuatt.com/articles/criminal-report-not-filed/
 
